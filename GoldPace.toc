@@ -1,0 +1,8 @@
+## Interface: 110002
+## Title: GoldPace
+## Notes: Lightweight live session Gold-Per-Hour pacing and wipe repair cost HUD.
+## Author: Heidi Seckman
+## Version: 0.1.0
+## SavedVariables: GoldPaceDB
+
+GoldPace.lua
